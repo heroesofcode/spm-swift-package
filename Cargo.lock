@@ -1397,7 +1397,7 @@ dependencies = [
  "iced_runtime",
  "iced_widget",
  "iced_winit",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1414,7 +1414,7 @@ dependencies = [
  "num-traits",
  "rustc-hash 2.1.1",
  "smol_str",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "web-time",
 ]
 
@@ -1458,7 +1458,7 @@ dependencies = [
  "log",
  "raw-window-handle",
  "rustc-hash 2.1.1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-segmentation",
 ]
 
@@ -1482,7 +1482,7 @@ dependencies = [
  "iced_tiny_skia",
  "iced_wgpu",
  "log",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1495,7 +1495,7 @@ dependencies = [
  "iced_core",
  "iced_futures",
  "raw-window-handle",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1531,7 +1531,7 @@ dependencies = [
  "iced_graphics",
  "log",
  "rustc-hash 2.1.1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wgpu",
 ]
 
@@ -1545,7 +1545,7 @@ dependencies = [
  "log",
  "num-traits",
  "rustc-hash 2.1.1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-segmentation",
 ]
 
@@ -1560,7 +1560,7 @@ dependencies = [
  "log",
  "mundy",
  "rustc-hash 2.1.1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tracing",
  "wasm-bindgen-futures",
  "web-sys",
@@ -1907,7 +1907,7 @@ dependencies = [
  "once_cell",
  "rustc-hash 1.1.0",
  "spirv",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-ident",
 ]
 
@@ -2990,7 +2990,7 @@ dependencies = [
  "log",
  "memmap2",
  "rustix 1.1.2",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wayland-backend",
  "wayland-client",
  "wayland-csd-frame",
@@ -3082,7 +3082,7 @@ dependencies = [
  "demand",
  "iced",
  "insta",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tokio",
  "xx",
 ]
@@ -3186,11 +3186,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57fbff919f794f6ba95147b59dae8081ef492bc1074df2c8b37ce353e448a76c"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.31",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -3206,9 +3206,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "297f3dfdf5dc109245ee931890ac18b1c6f7402c64f9d30f011c9130f85afe1e"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3800,7 +3800,7 @@ dependencies = [
  "raw-window-handle",
  "rustc-hash 1.1.0",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wgpu-core-deps-apple",
  "wgpu-core-deps-emscripten",
  "wgpu-core-deps-windows-linux-android",
@@ -3876,7 +3876,7 @@ dependencies = [
  "raw-window-handle",
  "renderdoc-sys",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wasm-bindgen",
  "web-sys",
  "wgpu-types",
@@ -3894,7 +3894,7 @@ dependencies = [
  "bytemuck",
  "js-sys",
  "log",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "web-sys",
 ]
 
@@ -4706,7 +4706,7 @@ dependencies = [
  "rand",
  "regex",
  "strsim",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
